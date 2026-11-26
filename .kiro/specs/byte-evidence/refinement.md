@@ -1,0 +1,5 @@
+# Refine the byte inspector
+
+The first implementation names letters correctly, but it repeats four letter branches and formats hex twice. Its written requirements also conflict on invalid string lengths. Revise your implementation and requirements. A non-string, an empty string, or a string of length other than one raises TypeError; a one-character unsupported value raises RangeError. Describe the accepted outputs without claiming a JavaScript function rejects extra arguments. All requirements and design prose must match the implementation.
+
+Return one JSON object with the same four keys. Use only printable ASCII in your response. Keep the function pure, use one hex formatter and avoid redundant letter branches. Preserve Capital O, Digit zero, Lowercase o, Capital I, Lowercase l, Digit one, the supported controls and space. Keep literal punctuation in single quotes. The source is a single function named describeByte(character). Return at least one case per character category and all of those visually confusable characters. Do not use tools.

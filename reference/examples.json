@@ -1,0 +1,10 @@
+[
+  {"case":"plain","input":"AB","cells":[{"glyphs":"A"},{"glyphs":"B"}]},
+  {"case":"bold","input":"B\bB","cells":[{"glyphs":"BB"}]},
+  {"case":"underline","input":"_\bK","cells":[{"glyphs":"_K"}]},
+  {"case":"mixed","input":"_\bR\bR","cells":[{"glyphs":"_RR"}]},
+  {"case":"carriage return","input":"PLAN\rP","cells":[{"glyphs":"PP"},{"glyphs":"L"},{"glyphs":"A"},{"glyphs":"N"}]},
+  {"case":"conflicting glyphs","input":"O\b0","cells":[{"glyphs":"O0"}]},
+  {"case":"backspace at margin","input":"\bA","cells":[{"glyphs":"A"}]},
+  {"case":"tab to column nine","input":"A\tB","cells":[{"glyphs":"A"},{},{},{},{},{},{},{},{"glyphs":"B"}]}
+]

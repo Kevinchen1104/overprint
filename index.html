@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#164f48">
+<title>Overprint: Impact print reader</title><link rel="stylesheet" href="style.css">
+<script src="press.js" defer></script><script src="readings.js" defer></script><script src="samples.js" defer></script><script src="app.js" defer></script></head>
+<body>
+<header><div class="brand"><i aria-hidden="true">///</i><h1>Overprint</h1></div><div class="files"><button id="open" class="primary">Open file</button><button id="export">Export text <span aria-hidden="true">↓</span></button><input id="upload" type="file" hidden></div></header>
+<main><div class="shelf"><div><span class="label">Print stream</span><h2 id="filename"></h2></div><label class="sample-select">Load sample <select id="sample"><option value="ticket">Night shift ticket</option><option value="pydoc">Python help page</option></select></label></div>
+<div id="message" role="status"></div>
+<div class="workbench">
+<section class="volume" aria-label="Print proof">
+<div class="volume-title"><strong>Paper proof</strong><span id="stats"></span></div>
+<form id="find"><label for="query">Find a reading</label><input type="search" id="query" maxlength="64" placeholder="e.g. 07" autocomplete="off"><button type="submit">Find</button><button id="nextMatch" type="button" hidden>Next match</button></form><div id="findStatus" role="status"></div>
+<div class="paper"><div id="rows" role="group" tabindex="0" aria-label="Paper cells. Use the arrow keys to inspect a cell."></div></div>
+<div class="paging"><div><button id="prevRows" aria-label="Previous lines">↑</button><span id="rowPage"></span><button id="nextRows" aria-label="Next lines">↓</button></div><div><button id="prevCols" aria-label="Previous columns">←</button><span id="colPage"></span><button id="nextCols" aria-label="Next columns">→</button></div></div>
+</section>
+<aside><div class="aside-head"><span class="label">Cell inspector</span><h2>Impression history</h2></div>
+<div class="coordinates" id="coord"></div><div class="inkpad" id="inkpad" aria-hidden="true"></div><strong id="kind"></strong><p id="meaning"></p>
+<div class="history-head"><strong>Strike order</strong><span id="strikeCount"></span></div><ol id="strikes"></ol><p id="older"></p><button id="nextLayer">Next layered cell <span aria-hidden="true">→</span></button>
+</aside></div>
+<section class="transport" aria-label="Replay the print stream"><div class="timeline"><label for="timeline">Byte position</label><input id="timeline" type="range" min="0" step="1"><output id="byte"></output></div>
+<div class="deck"><div class="keys"><button id="play" class="primary">Replay</button><button id="back" aria-label="Step back one byte">◂ Step back</button><button id="next" aria-label="Step forward one byte">Step forward ▸</button></div><label>Speed <select id="speed"><option value="4">4 bytes/s</option><option value="20" selected>20 bytes/s</option><option value="100">100 bytes/s</option></select></label><div class="readout"><span id="operation"></span><span id="head"></span></div></div></section>
+<span class="sr-only" id="spoken" role="status"></span>
+<details id="transcript"><summary>Searchable transcription</summary><p>Conflicting glyphs appear in strike order inside ⟦ ⟧. Export text saves this full transcription.</p><pre id="plain"></pre></details>
+<footer>ASCII impact-print reader <span>Files stay on this device.</span></footer></main></body></html>

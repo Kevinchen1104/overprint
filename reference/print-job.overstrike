@@ -1,0 +1,21 @@
+Python Library Documentation: class PrintJob in module __main__
+
+class PPrriinnttJJoobb(builtins.object)
+ |  A proof sheet for a community print shop.
+ |
+ |  Methods defined here:
+ |
+ |  aaddvvaannccee(self, lines: int = 1)
+ |      Advance the paper before the next impression.
+ |
+ |  rreepprriinntt(self, line: int, copies: int = 1)
+ |      Print the requested line again while preserving its first impression.
+ |
+ |  ----------------------------------------------------------------------
+ |  Data descriptors defined here:
+ |
+ |  ____ddiicctt____
+ |      dictionary for instance variables
+ |
+ |  ____wweeaakkrreeff____
+ |      list of weak references to the object
